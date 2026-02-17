@@ -1,0 +1,10 @@
+INSERT INTO users (full_name, age, title, country) VALUES ('Emil Schroeder', 20, 'Principal Branding Associate', 'Swaziland'),'940.422.2641');
+INSERT INTO users (full_name, age, title, country) VALUES ('Ellis Boyer IV', 41, 'Lead Directives Producer', 'Ghana'),'143-359-8178 x517');
+INSERT INTO users (full_name, age, title, country) VALUES ('Paul Green', 18, 'Legacy Response Producer', 'Christmas Island'),'1-045-487-9231');
+INSERT INTO users (full_name, age, title, country) VALUES ('Caryn Leuschke', 50, 'Legacy Functionality Facilitator', 'Bhutan'),'(519) 871-6405');
+INSERT INTO users (full_name, age, title, country) VALUES ('Luther Rowe DDS', 23, 'Human Program Analyst', 'Azerbaijan'),'1-251-988-7862 x14947');
+INSERT INTO users (full_name, age, title, country) VALUES ('Tracy Bailey', 33, 'Senior Markets Assistant', 'Dominica'),'(474) 175-4434');
+INSERT INTO users (full_name, age, title, country) VALUES ('Jesica Miller', 39, 'Lead Response Architect', 'Mexico'),'1-812-368-1056 x627');
+INSERT INTO users (full_name, age, title, country) VALUES ('Dr. Minna Wilderman', 50, 'Global Group Assistant', 'Denmark'),'1-628-225-4618');
+INSERT INTO users (full_name, age, title, country) VALUES ('Aleshia Schuppe', 25, 'Investor Research Agent', 'Canada'),'910-178-4835');
+INSERT INTO users (full_name, age, title, country) VALUES ('Tillie Bechtelar', 48, 'Corporate Program Engineer', 'South Georgia and the South Sandwich Islands'),'1-663-306-7880 x594');
